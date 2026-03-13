@@ -1,4 +1,4 @@
-# baisc-flash-adc
+# basic-flash-adc
 A 3 bit basic flash adc schematic design
 This is a basic **3-bit Flash ADC** design I created during my second year, using **strong-arm latch comparators** and simple encoding logic.  
 The design was built and simulated in **Cadence Virtuoso**, following concepts from Trevor Caldwell’s comparator notes:  
